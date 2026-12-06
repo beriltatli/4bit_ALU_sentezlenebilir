@@ -1,4 +1,4 @@
-# Assignment 4 – 4-Bit Synthesizable ALU (`always @(*)` + `case`)
+# 4-Bit Synthesizable ALU (`always @(*)` + `case`)
 
 ![Verilog](https://img.shields.io/badge/HDL-Verilog-blue) ![Simulator](https://img.shields.io/badge/simulated%20with-Icarus%20Verilog%2012-success) ![Course](https://img.shields.io/badge/course-EEM4005-orange) ![Style](https://img.shields.io/badge/modelling-behavioral%20%2F%20synthesizable-8957e5) ![Tests](https://img.shields.io/badge/self--checking%20tests-2064%20passed-brightgreen)
 
